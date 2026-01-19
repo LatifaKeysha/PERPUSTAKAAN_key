@@ -570,7 +570,7 @@ curl http://localhost:8081/api/anggota
 ```bash
 # Yellow is OK for single-node
 curl http://localhost:9200/_cluster/health
-```
+```bv
 
 ---
 
